@@ -1,0 +1,1 @@
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Example Business Name","url":"https://example.com","telephone":"+1-555-000-0000","address":{"@type":"PostalAddress","streetAddress":"123 Main Street","addressLocality":"City","addressRegion":"State","postalCode":"00000","addressCountry":"US"},"openingHours":"Mo-Fr 09:00-17:00"}
