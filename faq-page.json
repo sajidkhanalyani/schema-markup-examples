@@ -1,0 +1,2 @@
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Example question?","acceptedAnswer":{"@type":"Answer","text":"Example answer that is also visible on the page."}}]}
+
